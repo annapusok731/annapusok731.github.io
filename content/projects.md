@@ -32,7 +32,7 @@ Presented at the Cognitive Development Society (2026) and Budapest CEU Conferenc
 
 How do autistic and neurotypical children judge different reasons for breaking a promise? This project looks at autistic children's moral reasoning about promises and the justifications that make breaking them more or less acceptable.
 
-We are still looking for 3-6-year-old autistic children for this project! Here's the interest form for the project: 
+We are still looking for 3-6-year-old autistic children for this project! Here's the [interest form for the project] (https://forms.gle/zqWLZvpB7RSsYJfi6)
 
 Presented at the Budapest CEU Conference on Cognitive Development (2027). [View poster (PDF)](posters/PEAR_ASD.pdf)
 
