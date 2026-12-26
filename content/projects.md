@@ -26,7 +26,7 @@ Comparing holistic face processing in typically developing children and children
 
 Presented at the Cognitive Development Society (2026), the Budapest CEU Conference on Cognitive Development (2027), and the Society for Research in Child Development (2027).
 
-## Justifications for promise-breaking
+## Justifications for promise-breaking in autism 
 
 *With L. Li and Leslie Carver · UC San Diego*
 
@@ -34,11 +34,6 @@ How do autistic and neurotypical children judge different reasons for breaking a
 
 Presented at the Budapest CEU Conference on Cognitive Development (2027).
 
-## Early experience and holistic face processing
-
-*With J. McClellan, T. Yates and David J. Lewkowicz · Yale University*
-
-Investigating how early experience shapes holistic face processing in young children. Paper in preparation.
 
 ## Brain correlates of anxiety in autism
 
@@ -48,10 +43,3 @@ Neuroimaging work showing that the brain correlates of anxiety in autism are mod
 
 Presented at the Yale Let's Talk Research Symposium (2024) and the Yale Child Study Center (2022).
 
-## Estrus as a biological variable in rodent research
-
-*With Kate Cammack · Sewanee: The University of the South*
-
-Undergraduate research on reliably identifying estrus stage in behavioral neuroscience studies with mice, and on sex differences in oxycodone place preference.
-
-Presented at the Mid-South Psychology Conference (2022) and the Georgia Undergraduate Research Conference (2023).
