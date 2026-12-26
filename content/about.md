@@ -3,8 +3,6 @@
     # Big heading      ## Section heading
     **bold**   *italic*   [link text](https://example.com)
     - bullet point
-  To add a photo: put a file like "anna.jpg" in the images/ folder, then uncomment the line below
-  (the word "photo" in the brackets makes it float to the right of the text).
 -->
 
 ![photo of me](images/me.jpeg)
