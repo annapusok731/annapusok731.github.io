@@ -16,7 +16,7 @@ Before UC San Diego, I was a joint postgraduate research associate at Yale Unive
 
 ## Research interests
 
-- Social cognition in early childhood
+- Social cognition in infants and children
 - Typical and atypical development
 - Brain development
 
