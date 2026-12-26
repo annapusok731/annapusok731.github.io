@@ -21,5 +21,5 @@
 ### Sewanee: The University of the South
 *Sewanee, TN*
 
-- B.Sc. with Honors in Neuroscience and Psychology — *May 2023*
+- B.Sc. with Honors in Neuroscience and Psychology — *2023*
 - Institutional honors: magna cum laude
