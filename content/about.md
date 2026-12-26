@@ -7,7 +7,7 @@
   (the word "photo" in the brackets makes it float to the right of the text).
 -->
 
-![photo of Anna](images/me.jpg) -->
+![photo of Anna](images/me.jpg)
 
 
 I'm a PhD student in **Developmental Psychology**, with a specialization in **Cognitive Science**, at the [University of California, San Diego](https://psychology.ucsd.edu/).
