@@ -5,7 +5,7 @@
 
 # Curriculum Vitae
 
-<a class="cv-download" href="images/Pusok_CV.pdf">Download PDF</a>
+<a class="cv-download" href="images/Pusok_CV">Download PDF</a>
 
 [annapusok@ucsd.edu](mailto:annapusok@ucsd.edu)
 
