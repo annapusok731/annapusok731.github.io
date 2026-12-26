@@ -7,8 +7,6 @@
 
 <a class="cv-download" href="images/Pusok_CV">Download PDF</a>
 
-[annapusok@ucsd.edu](mailto:annapusok@ucsd.edu)
-
 ## Education
 
 ### University of California, San Diego
