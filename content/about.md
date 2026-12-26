@@ -9,7 +9,6 @@
 
 <!-- ![photo of Anna](images/anna.jpg) -->
 
-# Hi, I'm Anna.
 
 I'm a PhD student in **Developmental Psychology**, with a specialization in **Cognitive Science**, at the [University of California, San Diego](https://psychology.ucsd.edu/).
 
