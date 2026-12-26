@@ -25,39 +25,11 @@
 - Institutional honors: magna cum laude
 - Member: Phi Beta Kappa; Omicron Delta Kappa; Nu Rho Psi; Psi Chi
 
-## Research Positions
-
-### Joint Postgraduate Research Associate
-*Yale University, New Haven, CT · 2024–2025*
-
-- Turk-Browne Lab (PI: Dr. Nicholas B. Turk-Browne)
-- Language, Learning, and Multisensory Brain Lab (PI: Dr. David J. Lewkowicz)
-
-### Visiting Research Fellow
-*Yale Child Study Center, New Haven, CT · 2022*
-
-- Sukhodolsky Lab (PI: Dr. Denis Sukhodolsky)
-- Ibrahim Lab (PI: Dr. Karim Ibrahim)
-
-### Lab Manager
-*University of the South, Sewanee, TN · 2019–2023*
-
-- Behavioral Neuroscience Laboratory (PI: Dr. Kate Cammack)
-
-## Honors and Awards
-
-- **2026** · Graduate & Professional Student Association Travel Award, UC San Diego ($400)
-- **2025** · Norman H. Anderson Travel Award, UC San Diego ($1,200)
-- **2022** · Yale Developmental Summer Fellowship ($3,200)
-- **2021** · Yale Developmental Summer Fellowship (remote) ($500)
-- **2020** · Sewanee Undergraduate Summer Research Fellowship (remote) ($2,000)
-- **2019–2023** · Dean's Honors List, The University of the South
-- **2019–2023** · Klein Family Scholarship, a four-year academic and leadership award given annually to a Hungarian student for study at The University of the South
 
 ## Papers
 
-- McClellan, J., Yates, T., **Pusok, A.**, Lewkowicz, D. J. (in prep). The effects of early experience on holistic face processing in young children.
 - **Pusok, A.**, Carver, L., Schachner, A. (in prep). Children understand that objects can serve as self-presentational tools.
+- McClellan, J., Yates, T., **Pusok, A.**, Lewkowicz, D. J. (in prep). The effects of early experience on holistic face processing in young children.
 
 ## Presentations
 
@@ -90,28 +62,3 @@
 ### University of the South
 
 - Drugs and Behavior with lab — *Spring 2023, ~20 students*
-
-### Guest Lectures
-
-- Visual Cognition (Dr. Tim Brady)
-- Social Cognition (Dr. Piotr Winkielman)
-- Clinical Psychology (Dr. E. Nathaniel Chapman)
-
-## Mentored Undergraduates
-
-### University of California, San Diego
-*Research Assistants*
-
-- Shruthi Subramaniyan
-- Hannah Green
-- Anushka Bhatt
-
-### Yale University
-*Research Assistants*
-
-- Olivia Schnur (now: project manager, Northeastern University)
-
-## Service
-
-- **2024–2025** · Vice-President of Public Relations, Yale Postgraduate Association, Yale University
-- **2020–2023** · Reviewer, *Impulse: The Premier Undergraduate Neuroscience Journal*
