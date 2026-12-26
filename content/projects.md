@@ -12,27 +12,29 @@
 
 ## Objects as self-presentational tools
 
-*With Leslie Carver and A. Schachner · UC San Diego*
+*With Dr. Leslie Carver and Dr. Adena Schachner · UC San Diego*
 
-Do children understand that the things we own and display can be used to shape how others see us? This project examines whether young children recognize that objects can serve as tools for self-presentation.
+This project examines whether  children recognize that objects can serve as tools for self-presentation and can help manage their reputations.
 
 Poster will be presented at the Society for Research in Child Development (2027).
 
 ## Holistic face processing in autism
 
-*With Leslie Carver · UC San Diego*
+*With Dr. Leslie Carver · UC San Diego*
 
-Comparing holistic face processing in typically developing children and children with autism spectrum disorder, to understand how face perception develops along different paths.
+In this project, we compare holistic face processing in children with and without autism, using the composite face effect task.
 
-Presented at the Cognitive Development Society (2026) and Budapest CEU Conference on Cognitive Development (2027). Check out our poster here!
+Presented at the Cognitive Development Society (2026) and Budapest CEU Conference on Cognitive Development (2027).
 
 ## Justifications for promise-breaking in autism 
 
 *With Dr. Leon Li and Dr. Leslie Carver · UC San Diego*
 
-How do autistic and neurotypical children judge different reasons for breaking a promise? This project looks at children's moral reasoning about commitments and the justifications that make breaking them more or less acceptable.
+How do autistic and neurotypical children judge different reasons for breaking a promise? This project looks at autistic children's moral reasoning about promises and the justifications that make breaking them more or less acceptable.
 
-Presented at the Budapest CEU Conference on Cognitive Development (2027). Check out our poster here!
+We are still looking for 3-6-year-old autistic children for this project! Here's the interest form for the project: 
+
+Presented at the Budapest CEU Conference on Cognitive Development (2027). [View poster (PDF)](posters/PEAR_ASD.pdf)
 
 
 ## Brain correlates of anxiety in autism
@@ -41,5 +43,5 @@ Presented at the Budapest CEU Conference on Cognitive Development (2027). Check 
 
 Neuroimaging work showing that the brain correlates of anxiety in autism are moderated by social impairment.
 
-Presented at the Yale Let's Talk Research Symposium (2024) and the Developmental Science Summer Internship Research Symposium (2022). Check out our poster here!
+Presented at the Yale Let's Talk Research Symposium (2024) and the Developmental Science Summer Internship Research Symposium (2022). [View poster (PDF)](posters/DSSI_poster.pdf)
 
