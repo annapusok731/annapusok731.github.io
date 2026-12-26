@@ -19,7 +19,8 @@
 - Advisor: Dr. Leslie Carver
 
 ### Sewanee: The University of the South
-*Sewanee, TN*
+*Sewanee, Tennessee*
 
 - B.Sc. with Honors in Neuroscience and Psychology — *2023*
 - Institutional honors: magna cum laude
+- Advisor(s): Dr. Kate Cammack and Dr. Karen Yu
